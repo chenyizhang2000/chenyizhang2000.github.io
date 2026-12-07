@@ -4,6 +4,7 @@
   authors: Shunhua Jiang, Lawrence Li, Aaron Sidford, Chenyi Zhang
   year: 2027
   venue: SODA 2027 (to appear)
+  arxiv: https://arxiv.org/abs/2612.06765
   selected_order: 4
 
 - title: Quantum circuit compilation with constant overhead
