@@ -13,6 +13,7 @@
   year: 2026
   venue: Preprint
   arxiv: https://arxiv.org/abs/2609.39092
+  note: QIP 2027.
   selected_order: 1
 
 - title: Breaking the cubic barrier for the inverse-free Solovay-Kitaev algorithm
